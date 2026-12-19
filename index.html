@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">TaskFlow</div>
+        <p>Plan your work. Track your progress. Get things done.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="board-heading">
+            <div>
+                <h1>My Kanban Board</h1>
+                <p>Organize your tasks and stay productive.</p>
+            </div>
+
+            <button id="add-task-btn" class="add-task-btn">
+                + Add Task
+            </button>
+        </section>
+
+        <section class="board">
+
+            <!-- To-Do Column -->
+            <div class="column todo-column" data-status="todo">
+                <div class="column-header">
+                    <h2>To-Do</h2>
+                    <span class="task-count" id="todo-count">0</span>
+                </div>
+
+                <div class="task-list" id="todo-list"></div>
+            </div>
+
+            <!-- Doing Column -->
+            <div class="column doing-column" data-status="doing">
+                <div class="column-header">
+                    <h2>Doing</h2>
+                    <span class="task-count" id="doing-count">0</span>
+                </div>
+
+                <div class="task-list" id="doing-list"></div>
+            </div>
+
+            <!-- Done Column -->
+            <div class="column done-column" data-status="done">
+                <div class="column-header">
+                    <h2>Done</h2>
+                    <span class="task-count" id="done-count">0</span>
+                </div>
+
+                <div class="task-list" id="done-list"></div>
+            </div>
+
+        </section>
+
+        <p id="message" class="message" aria-live="polite"></p>
+
+    </main>
+
+    <footer class="footer">
+        <p>Built with HTML, CSS and JavaScript | TaskFlow © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
